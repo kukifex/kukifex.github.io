@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>kukifex – Apps zum Antippen</title>
+<meta name="description" content="Private Seite für Familie und Freunde.">
+<meta name="theme-color" content="#eef2f5">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="kukifex.css">
+</head>
+<body>
+<div class="seite">
+    <header>
+        <h1 class="marke" translate="no">kukifex</h1>
+        <fieldset class="filter" id="filter">
+            <legend class="nurleser">Für wen?</legend>
+            <label><input type="radio" name="f" value="alle" checked><span>Alle</span></label>
+            <label><input type="radio" name="f" value="3"><span>Ab 3</span></label>
+            <label><input type="radio" name="f" value="6"><span>Ab 6</span></label>
+            <label><input type="radio" name="f" value="18"><span>Erwachsene</span></label>
+        </fieldset>
+        <p class="nurleser" id="ansage" aria-live="polite"></p>
+    </header>
+    <main>
+        <h2 class="nurleser">Apps</h2>
+        <ul class="raster" id="raster"></ul>
+        <noscript><p>Die Liste der Apps braucht JavaScript. Direkt zu den Apps: <a href="https://github.com/kukifex">github.com/kukifex</a></p></noscript>
+    </main>
+    <footer>
+        <span>Privat, für Familie und Freunde. Alle Apps laufen im Browser, auch auf dem iPad.</span>
+        <nav aria-label="Fußzeile"><a href="https://github.com/kukifex">Quellcode auf GitHub</a> <a href="datenschutz.html">Datenschutz</a></nav>
+    </footer>
+</div>
+<script src="stand.js"></script>
+<script src="kukifex.js"></script>
+</body>
+</html>

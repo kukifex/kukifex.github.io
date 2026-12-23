@@ -1,0 +1,60 @@
+/* erzeugt von tools\Update-Stand.ps1 - nicht von Hand aendern */
+window.KUKIFEX_STAND = {
+  "apps": [
+    {
+      "repo": "LeseBOT",
+      "titel": "LeseBOT",
+      "text": "Lesen lernen in der 1. Klasse",
+      "bild": "img/symbol-512.png",
+      "farbe": "#1f3a8a",
+      "status": "alpha",
+      "ab": 6,
+      "reihenfolge": 1,
+      "version": "0.5.0"
+    },
+    {
+      "repo": "BuddelKING",
+      "titel": "BuddelKING",
+      "text": "Kristalle ausgraben",
+      "bild": "img/app-512.png",
+      "farbe": "#7a3fd6",
+      "status": "alpha",
+      "ab": 6,
+      "reihenfolge": 2,
+      "version": "1.0.2"
+    },
+    {
+      "repo": "AutoFUN",
+      "titel": "AutoFUN",
+      "text": "Feuerwehr, Polizei, Bagger",
+      "bild": "img/app-512.png",
+      "farbe": "#2a9fd8",
+      "status": "alpha",
+      "ab": 3,
+      "reihenfolge": 3,
+      "version": "1.3.0"
+    },
+    {
+      "repo": "KameraKID",
+      "titel": "KameraKID",
+      "text": "200 Kamera-Effekte",
+      "bild": "img/app-512.png",
+      "farbe": "#e8336f",
+      "status": "beta",
+      "ab": 4,
+      "reihenfolge": 4,
+      "version": "2.0.0"
+    }
+  ],
+  "konzepte": [
+    {
+      "titel": "Neue App",
+      "text": "Name folgt"
+    },
+    {
+      "titel": "Werkzeug",
+      "text": "Für Erwachsene, Name folgt",
+      "ab": 18
+    }
+  ]
+};
