@@ -22,6 +22,7 @@ h1, h2 { text-wrap: balance; }
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding: 2.4rem 0 2.6rem; }
 .marke { margin: 0; font: 700 3rem/1 var(--rund); letter-spacing: -0.03em; }
 .marke a { color: inherit; text-decoration: none; }
+.marke img { width: 1.08em; height: auto; margin-right: .24em; vertical-align: -.2em; }
 
 .filter { display: flex; gap: .3rem; border: 0; margin: 0; padding: .3rem; min-width: 0; background: #fff; border-radius: 999px; box-shadow: 0 1px 2px rgba(24, 35, 47, .12); }
 .filter label { position: relative; display: block; }

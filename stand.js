@@ -10,7 +10,7 @@ window.KUKIFEX_STAND = {
       "status": "alpha",
       "ab": 6,
       "reihenfolge": 1,
-      "version": "0.5.0"
+      "version": "0.7.0"
     },
     {
       "repo": "BuddelKING",
@@ -43,7 +43,7 @@ window.KUKIFEX_STAND = {
       "status": "beta",
       "ab": 4,
       "reihenfolge": 4,
-      "version": "2.0.0"
+      "version": "2.0.1"
     }
   ],
   "konzepte": [
