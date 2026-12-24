@@ -105,10 +105,9 @@
         var s = stufe(status);
         return '<span class="reife" aria-hidden="true">' + STUFEN.map(function (x, i) { return '<i' + (i <= s ? ' class="ja"' : '') + '></i>'; }).join('') + '</span>';
     }
-    /* Altersangabe: Text neben dem Namen, dazu dieselbe Figur wie im Filter als Abzeichen (Symbole stehen in index.html) */
-    function alter(ab) { return ab ? '<span class="ab">ab ' + ab + '</span>' : ''; }
-    function fuer(ab) {
-        return ab ? '<span class="fuer" aria-hidden="true"><svg viewBox="0 0 30 48"><use href="#f-' + (ab < 6 ? 'klein' : ab < 18 ? 'mittel' : 'gross') + '"/></svg></span>' : '';
+    /* Altersstufe neben dem Namen: dieselbe Figur wie im Filter, die Zahl nur fuer Vorleser und als Hinweis beim Zeigen (Symbole stehen in index.html) */
+    function alter(ab) {
+        return ab ? '<span class="ab" title="ab ' + ab + '"><svg viewBox="0 0 30 48" aria-hidden="true"><use href="#f-' + (ab < 6 ? 'klein' : ab < 18 ? 'mittel' : 'gross') + '"/></svg><span class="nurleser">ab ' + ab + '</span></span>' : '';
     }
     function kachelApp(a) {
         var adresse = BASIS + a.repo + '/';
@@ -116,7 +115,7 @@
             ? '<img src="' + esc(adresse + a.bild) + '" alt="" width="512" height="512" decoding="async">'
             : '<span class="buchstabe" aria-hidden="true">' + esc(a.titel.charAt(0)) + '</span>';
         return '<li class="app" style="--f:' + a.farbe + '"><a href="' + esc(adresse) + '">' +
-            '<span class="kachel">' + bild + fuer(a.ab) + '</span>' +
+            '<span class="kachel">' + bild + '</span>' +
             '<span class="titel"><b translate="no">' + esc(a.titel) + '</b> ' + alter(a.ab) + '</span> ' +
             (a.text ? '<span class="text">' + esc(a.text) + '</span> ' : '') + leiste(a.status) +
             '<span class="stand"><b>' + STUFEN[stufe(a.status)][1] + '</b> ' + (a.version ? '<span>Version ' + esc(a.version) + '</span>' : '') + '</span></a></li>';
@@ -126,7 +125,7 @@
             ? '<path d="M38 70 66 42l8 8-28 28-10 2zM62 46l8 8" stroke-width="4" stroke-linejoin="round"/>'
             : '<path d="M60 44v32M44 60h32" stroke-width="5" stroke-linecap="round"/>';
         return '<li class="app platz"><span class="kachel"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" aria-hidden="true">' +
-            '<rect x="3" y="3" width="114" height="114" rx="33" stroke-width="3" stroke-dasharray="9 7"/>' + zeichen + '</svg>' + fuer(p ? p.ab : 0) + '</span>' +
+            '<rect x="3" y="3" width="114" height="114" rx="33" stroke-width="3" stroke-dasharray="9 7"/>' + zeichen + '</svg></span>' +
             (p
                 ? '<span class="titel"><b>' + esc(p.titel) + '</b> ' + alter(p.ab) + '</span>' +
                   (p.text ? '<span class="text">' + esc(p.text) + '</span>' : '') + leiste('idee') + '<span class="stand"><b>Im Konzept</b></span>'

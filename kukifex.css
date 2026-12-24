@@ -42,19 +42,16 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .kachel { aspect-ratio: 1; border-radius: 28%; background: var(--f); display: grid; place-items: center;
     box-shadow: 0 16px 30px -18px var(--f); transition: transform .12s ease-out; }
 .kachel img { width: 74%; height: auto; aspect-ratio: 1; border-radius: 24%; display: block; box-shadow: 0 8px 18px -8px rgba(0, 0, 0, .45); }
-/* Abzeichen auf der Kachelecke: fuer wen die App ist, gleiche Figur wie im Filter */
-.kachel { position: relative; }
-.fuer { position: absolute; right: -3%; bottom: -3%; width: 30%; aspect-ratio: 1; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 3px 10px -2px rgba(24, 35, 47, .4); }
-.fuer svg { height: 80%; width: auto; aspect-ratio: 30 / 48; display: block; }
 .kachel .buchstabe { color: #fff; font: 700 4rem/1 var(--rund); }
 .app > a:active .kachel { transform: scale(.95); }
 .app > a:focus-visible { outline: none; }
 .app > a:focus-visible .kachel { outline: 4px solid var(--tinte); outline-offset: 5px; }
 .app > a:hover .titel b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
 
-.titel { display: flex; justify-content: space-between; align-items: baseline; gap: .2rem .6rem; flex-wrap: wrap; margin: 1rem 0 0; }
+.titel { display: flex; justify-content: space-between; align-items: center; gap: .5rem; min-height: 2.3rem; margin: .8rem 0 0; }
 .titel b { font: 700 1.4rem/1.15 var(--rund); overflow-wrap: anywhere; min-width: 0; }
-.ab { flex: none; font-size: .9rem; color: var(--leise); }
+.ab { flex: none; position: relative; }
+.ab svg { display: block; width: 1.44rem; height: 2.3rem; }
 .text { display: block; margin: .2rem 0 .6rem; color: var(--leise); font-size: .95rem; line-height: 1.35; overflow-wrap: break-word; }
 .reife { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
 .reife i { height: 7px; border-radius: 4px; background: var(--linie); }
