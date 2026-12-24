@@ -10,7 +10,7 @@ window.KUKIFEX_STAND = {
       "status": "alpha",
       "ab": 6,
       "reihenfolge": 1,
-      "version": "0.7.0"
+      "version": "0.8.3"
     },
     {
       "repo": "BuddelKING",
@@ -21,7 +21,7 @@ window.KUKIFEX_STAND = {
       "status": "alpha",
       "ab": 6,
       "reihenfolge": 2,
-      "version": "1.0.2"
+      "version": "2.0.2"
     },
     {
       "repo": "AutoFUN",
@@ -32,7 +32,7 @@ window.KUKIFEX_STAND = {
       "status": "alpha",
       "ab": 3,
       "reihenfolge": 3,
-      "version": "1.3.0"
+      "version": "1.5.3"
     },
     {
       "repo": "KameraKID",
@@ -43,7 +43,7 @@ window.KUKIFEX_STAND = {
       "status": "beta",
       "ab": 4,
       "reihenfolge": 4,
-      "version": "2.1.0"
+      "version": "2.1.4"
     }
   ],
   "konzepte": [
