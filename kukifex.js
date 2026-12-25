@@ -138,6 +138,8 @@
         var f = wahl();
         var a = apps.filter(function (x) { return passt(x.ab, f); });
         var k = konzepte.filter(function (x) { return passt(x.ab, f); });
+        // letzte Reihe mit Konzept-Platzhaltern auffuellen (das Raster hat 2 oder 4 Spalten)
+        if (f === 'alle' && apps.length) { while ((a.length + k.length) % 4) { k.push({ titel: 'Neue App', text: 'Name folgt', ab: 0 }); } }
         var html = a.map(kachelApp).join('') + k.map(kachelPlatz).join('');
         if (!html) { html = '<li class="leer">' + (apps.length ? 'Für dieses Alter gibt es noch keine App.' : 'Die Apps konnten nicht geladen werden. Bitte die Seite später neu laden.') + '</li>'; }
         if (html !== gezeigt) { ul.innerHTML = html; gezeigt = html; }
