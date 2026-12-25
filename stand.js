@@ -142,7 +142,18 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 4,
       "reihenfolge": 18,
-      "version": "1.0.0"
+      "version": "1.0.1"
+    },
+    {
+      "repo": "MampfLOCH",
+      "titel": "MampfLOCH",
+      "text": "Futtern, bis alles verschluckt ist",
+      "bild": "img/app-512.png",
+      "farbe": "#6a3fd0",
+      "status": "preview",
+      "ab": 4,
+      "reihenfolge": 19,
+      "version": "1.0.1"
     }
   ],
   "konzepte": [
