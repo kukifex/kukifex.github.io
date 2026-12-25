@@ -107,7 +107,7 @@ window.KUKIFEX_STAND = {
       "text": "Zu zweit Dinos ausgraben",
       "bild": "konzepte/dinofund.webp",
       "farbe": "#4c8f3c",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 4
     },
     {

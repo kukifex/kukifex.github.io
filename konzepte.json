@@ -5,7 +5,7 @@
     { "repo": "NachtSCHICHT", "titel": "NachtSCHICHT", "text": "Heute Nacht geht einfach alles schief", "bild": "konzepte/nachtschicht.webp", "farbe": "#0f5560", "status": "entwicklung", "ab": 18 },
     { "repo": "NinjaDOJO", "titel": "NinjaDOJO", "text": "Rechnen mit Ninja-Kraft, 1. Klasse", "bild": "konzepte/ninjadojo.webp", "farbe": "#d9261c", "status": "entwicklung", "ab": 6 },
     { "repo": "GeisterHAUS", "titel": "GeisterHAUS", "text": "Zu zweit lustige Geister fangen", "bild": "konzepte/geisterhaus.webp", "farbe": "#5a45b0", "status": "entwicklung", "ab": 4 },
-    { "repo": "DinoFUND", "titel": "DinoFUND", "text": "Zu zweit Dinos ausgraben", "bild": "konzepte/dinofund.webp", "farbe": "#4c8f3c", "status": "konzept", "ab": 4 },
+    { "repo": "DinoFUND", "titel": "DinoFUND", "text": "Zu zweit Dinos ausgraben", "bild": "konzepte/dinofund.webp", "farbe": "#4c8f3c", "status": "entwicklung", "ab": 4 },
     { "repo": "KaufLADEN", "titel": "KaufLADEN", "text": "Mit Euro bezahlen lernen, 1. Klasse", "bild": "konzepte/kaufladen.webp", "farbe": "#e0a02a", "status": "konzept", "ab": 6 },
     { "repo": "WimmelWELT", "titel": "WimmelWELT", "text": "Suchen, staunen, Rätsel lösen", "bild": "konzepte/wimmelwelt.webp", "farbe": "#1f8a86", "status": "konzept", "ab": 4 },
     { "titel": "Werkzeug", "text": "Name folgt", "ab": 18 }
