@@ -44,6 +44,28 @@ window.KUKIFEX_STAND = {
       "ab": 4,
       "reihenfolge": 4,
       "version": "2.1.4"
+    },
+    {
+      "repo": "WurmRITT",
+      "titel": "WurmRITT",
+      "text": "Auf dem Sandwurm durch die Wüste",
+      "bild": "img/app-512.png",
+      "farbe": "#b5552a",
+      "status": "preview",
+      "ab": 6,
+      "reihenfolge": 5,
+      "version": "1.0.2"
+    },
+    {
+      "repo": "NachtSCHICHT",
+      "titel": "NachtSCHICHT",
+      "text": "Heute Nacht geht alles schief",
+      "bild": "img/app-512.png",
+      "farbe": "#0f5560",
+      "status": "preview",
+      "ab": 18,
+      "reihenfolge": 13,
+      "version": "1.0.0"
     }
   ],
   "konzepte": [
