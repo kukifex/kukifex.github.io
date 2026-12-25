@@ -63,6 +63,9 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .platz .kachel { background: transparent; box-shadow: none; color: var(--platz); }
 .platz .kachel > svg { width: 100%; height: 100%; display: block; }
 .platz .titel b { color: var(--leise); }
+/* geplante App mit eigenem Symbol: wie eine App, nur noch nicht zum Antippen */
+.geplant .kachel { background: var(--f); box-shadow: 0 16px 30px -18px var(--f); }
+.geplant .titel b { color: inherit; }
 
 .leer { grid-column: 1 / -1; padding: 3rem 1rem; text-align: center; color: var(--leise); border: 3px dashed #c6d0d9; border-radius: 28px; }
 
@@ -82,10 +85,12 @@ footer a:focus-visible, .blatt a:focus-visible, .marke a:focus-visible { outline
 
 /* Text bekommt immer zwei Zeilen, damit die Leisten einer Reihe auf gleicher Hoehe liegen */
 @media (max-width: 1099px) { .text { min-height: 2.7em; } }
+/* vier Spalten auf dem Tablet: auch lange Namen wie NachtSCHICHT bleiben in einer Zeile */
+@media (min-width: 640px) and (max-width: 1099px) { .titel b { font-size: min(1.4rem, 2.15vw); } }
 @media (max-width: 420px) {
     .marke { font-size: 2.6rem; }
     .filter span { min-width: 3.7rem; padding: .4rem .55rem; }
-    .titel b { font-size: 1.15rem; }
+    .titel b { font-size: min(1.15rem, 4.3vw); }
     .stand .wort { display: none; }      /* sonst zwei Zeilen neben "Entwicklung" */
 }
 @media (max-width: 350px) { .filter { flex-wrap: wrap; border-radius: 22px; } }

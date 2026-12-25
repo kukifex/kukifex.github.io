@@ -12,7 +12,8 @@
     Ablauf: sofort der mitgelieferte Stand (stand.js) oder der letzte Abruf dieses Browsers, dann live von GitHub.
     Die GitHub-Schnittstelle erlaubt ohne Anmeldung 60 Abfragen je Stunde und Anschluss; deshalb hoechstens eine
     Abfrage je zehn Minuten und Browser. Geht der Abruf schief, bleibt der letzte Stand stehen.
-    Geplante Apps stehen in konzepte.json (dieses Repository), sie erscheinen als Platzhalter mit der Stufe Konzept.
+    Geplante Apps stehen in konzepte.json (dieses Repository): titel, text, ab und, sobald es sie gibt, repo, bild (Pfad auf dieser
+    Seite), farbe, status (konzept | entwicklung). Ohne bild ein leerer Platzhalter. Ist das Repository als App da, verschwindet das Konzept.
 */
 (function () {
     'use strict';
@@ -121,11 +122,16 @@
             '<span class="stand"><b>' + STUFEN[stufe(a.status)][1] + '</b> ' + (a.version ? '<span><span class="wort">Version </span>' + esc(a.version) + '</span>' : '') + '</span></a></li>';
     }
     function kachelPlatz(p) {
+        var reife = leiste(p.status || 'konzept') + '<span class="stand"><b>' + STUFEN[stufe(p.status || 'konzept')][1] + '</b></span></li>';
+        if (p.bild) {   // geplante App mit eigenem Symbol: sieht aus wie eine App, ist aber noch kein Link
+            return '<li class="app platz geplant" style="--f:' + p.farbe + '"><span class="kachel"><img src="' + esc(p.bild) + '" alt="" width="512" height="512" decoding="async"></span>' +
+                '<span class="titel"><b translate="no">' + esc(p.titel) + '</b> ' + alter(p.ab) + '</span> ' + (p.text ? '<span class="text">' + esc(p.text) + '</span> ' : '') + reife;
+        }
         var zeichen = '<path d="M38 70 66 42l8 8-28 28-10 2zM62 46l8 8" stroke-width="4" stroke-linejoin="round"/>';
         return '<li class="app platz"><span class="kachel"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" aria-hidden="true">' +
             '<rect x="3" y="3" width="114" height="114" rx="33" stroke-width="3" stroke-dasharray="9 7"/>' + zeichen + '</svg></span>' +
             '<span class="titel"><b>' + esc(p.titel) + '</b> ' + alter(p.ab) + '</span>' +
-            (p.text ? '<span class="text">' + esc(p.text) + '</span>' : '') + leiste('konzept') + '<span class="stand"><b>Konzept</b></span></li>';
+            (p.text ? '<span class="text">' + esc(p.text) + '</span>' : '') + reife;
     }
     function passt(ab, f) {
         if (f === 'alle') { return true; }
@@ -137,7 +143,9 @@
     function zeichne(ansagen) {
         var f = wahl();
         var a = apps.filter(function (x) { return passt(x.ab, f); });
-        var k = konzepte.filter(function (x) { return passt(x.ab, f); });
+        var k = konzepte.filter(function (x) {
+            return passt(x.ab, f) && !apps.some(function (y) { return x.repo && y.repo.toLowerCase() === x.repo.toLowerCase(); });
+        });
         // letzte Reihe mit Konzept-Platzhaltern auffuellen (das Raster hat 2 oder 4 Spalten)
         if (f === 'alle' && apps.length) { while ((a.length + k.length) % 4) { k.push({ titel: 'Neue App', text: 'Name folgt', ab: 0 }); } }
         var html = a.map(kachelApp).join('') + k.map(kachelPlatz).join('');
@@ -159,7 +167,15 @@
     var mitgeliefert = window.KUKIFEX_STAND || { apps: [], konzepte: [] };
     function konzeptListe(l) {
         return (Array.isArray(l) ? l : []).map(function (p) {
-            return { titel: text(p.titel, 40) || 'Neue App', text: text(p.text, 90), ab: Math.max(0, Math.min(99, Math.round(zahl(p.ab, 0)))) };
+            return {
+                repo: /^[\w.\-]+$/.test(p.repo || '') ? p.repo : '',
+                titel: text(p.titel, 40) || 'Neue App',
+                text: text(p.text, 90),
+                bild: pfad(p.bild),
+                farbe: /^#[0-9a-f]{6}$/i.test(p.farbe || '') ? p.farbe : '#56636f',
+                status: stufe(p.status) === 1 ? 'entwicklung' : 'konzept',      // mehr gibt es ohne spielbare App nicht
+                ab: Math.max(0, Math.min(99, Math.round(zahl(p.ab, 0))))
+            };
         });
     }
     konzepte = konzeptListe(mitgeliefert.konzepte);
