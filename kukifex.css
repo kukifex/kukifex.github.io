@@ -86,6 +86,7 @@ footer a:focus-visible, .blatt a:focus-visible, .marke a:focus-visible { outline
     .marke { font-size: 2.6rem; }
     .filter span { min-width: 3.7rem; padding: .4rem .55rem; }
     .titel b { font-size: 1.15rem; }
+    .stand .wort { display: none; }      /* sonst zwei Zeilen neben "Entwicklung" */
 }
 @media (max-width: 350px) { .filter { flex-wrap: wrap; border-radius: 22px; } }
 @media (prefers-reduced-motion: reduce) { .kachel, .filter span { transition: none; } }

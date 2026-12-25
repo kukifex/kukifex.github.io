@@ -5,7 +5,7 @@
         1. das Thema (Topic) "kukifex-app" traegt,
         2. GitHub Pages eingeschaltet hat und
         3. im Wurzelordner eine Datei kukifex.json hat:
-           titel, text, bild (Pfad im Repo), farbe (#rrggbb), status (konzept | alpha | beta | release),
+           titel, text, bild (Pfad im Repo), farbe (#rrggbb), status (konzept | entwicklung | preview | release),
            ab (Alter), reihenfolge, version ("1.2.0" oder Pfad einer Skriptdatei, aus der VERSION gelesen wird).
     Thema entfernen = App verschwindet. Mehr ist nicht noetig, diese Seite muss dafuer nicht angefasst werden.
 
@@ -20,7 +20,7 @@
     var KONTO = 'kukifex', THEMA = 'kukifex-app', ZWEIG_ERSATZ = 'main';
     var LISTE = 'https://api.github.com/users/' + KONTO + '/repos?per_page=100&sort=pushed';
     var MERKER = 'kukifex-stand-1', FRISCH_MS = 10 * 60 * 1000;
-    var STUFEN = [['konzept', 'Konzept'], ['alpha', 'Alpha'], ['beta', 'Beta'], ['release', 'Release']];
+    var STUFEN = [['konzept', 'Konzept'], ['entwicklung', 'Entwicklung'], ['preview', 'Preview'], ['release', 'Release']];
     // Auf der eigenen Domain bleiben: GitHub Pages liefert die Apps unter jeder Domain der Startseite mit aus
     var BASIS = /(^|\.)kukifex\.(de|github\.io)$/.test(location.hostname) ? '/' : 'https://' + KONTO + '.github.io/';
 
@@ -40,7 +40,7 @@
         return /^[\w\-.\/]+(\?[\w=.\-]*)?$/.test(v) && v.indexOf('..') < 0 && v.charAt(0) !== '/' ? v : '';
     }
     function stufe(status) {
-        status = { idee: 'konzept', fertig: 'release' }[status] || status;      // alte Namen gelten weiter
+        status = { idee: 'konzept', alpha: 'entwicklung', beta: 'preview', fertig: 'release' }[status] || status;      // alte Namen gelten weiter
         for (var i = 0; i < STUFEN.length; i++) { if (STUFEN[i][0] === status) { return i; } }
         return -1;
     }
@@ -118,7 +118,7 @@
             '<span class="kachel">' + bild + '</span>' +
             '<span class="titel"><b translate="no">' + esc(a.titel) + '</b> ' + alter(a.ab) + '</span> ' +
             (a.text ? '<span class="text">' + esc(a.text) + '</span> ' : '') + leiste(a.status) +
-            '<span class="stand"><b>' + STUFEN[stufe(a.status)][1] + '</b> ' + (a.version ? '<span>Version ' + esc(a.version) + '</span>' : '') + '</span></a></li>';
+            '<span class="stand"><b>' + STUFEN[stufe(a.status)][1] + '</b> ' + (a.version ? '<span><span class="wort">Version </span>' + esc(a.version) + '</span>' : '') + '</span></a></li>';
     }
     function kachelPlatz(p) {
         var zeichen = '<path d="M38 70 66 42l8 8-28 28-10 2zM62 46l8 8" stroke-width="4" stroke-linejoin="round"/>';
