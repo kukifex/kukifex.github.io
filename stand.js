@@ -71,7 +71,7 @@ window.KUKIFEX_STAND = {
       "text": "Zu zweit Sand und Lava mischen",
       "bild": "konzepte/matschlab.webp",
       "farbe": "#2f2370",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 4
     },
     {
