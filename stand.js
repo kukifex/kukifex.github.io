@@ -116,7 +116,7 @@ window.KUKIFEX_STAND = {
       "text": "Mit Euro bezahlen lernen, 1. Klasse",
       "bild": "konzepte/kaufladen.webp",
       "farbe": "#e0a02a",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 6
     },
     {
