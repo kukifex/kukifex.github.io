@@ -57,6 +57,17 @@ window.KUKIFEX_STAND = {
       "version": "1.2.0"
     },
     {
+      "repo": "TraumKLEID",
+      "titel": "TraumKLEID",
+      "text": "Kleider wie aus dem Märchen",
+      "bild": "img/app-512.png",
+      "farbe": "#a066c8",
+      "status": "preview",
+      "ab": 18,
+      "reihenfolge": 11,
+      "version": "1.0.0"
+    },
+    {
       "repo": "MatschLAB",
       "titel": "MatschLAB",
       "text": "Sand, Wasser, Lava mischen",
@@ -77,6 +88,17 @@ window.KUKIFEX_STAND = {
       "ab": 18,
       "reihenfolge": 13,
       "version": "1.0.2"
+    },
+    {
+      "repo": "ChaosIT",
+      "titel": "ChaosIT",
+      "text": "Du bist die ganze IT",
+      "bild": "img/app-512.png",
+      "farbe": "#e8713a",
+      "status": "preview",
+      "ab": 18,
+      "reihenfolge": 14,
+      "version": "1.0.1"
     },
     {
       "repo": "NinjaDOJO",
@@ -120,7 +142,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 4,
       "reihenfolge": 16,
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "repo": "KaufLADEN",
