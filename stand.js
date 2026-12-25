@@ -7,7 +7,7 @@ window.KUKIFEX_STAND = {
       "text": "Lesen lernen in der 1. Klasse",
       "bild": "img/symbol-512.png",
       "farbe": "#1f3a8a",
-      "status": "alpha",
+      "status": "preview",
       "ab": 6,
       "reihenfolge": 1,
       "version": "0.8.3"
@@ -18,7 +18,7 @@ window.KUKIFEX_STAND = {
       "text": "Kristalle ausgraben",
       "bild": "img/app-512.png",
       "farbe": "#7a3fd6",
-      "status": "alpha",
+      "status": "preview",
       "ab": 6,
       "reihenfolge": 2,
       "version": "2.0.2"
@@ -29,7 +29,7 @@ window.KUKIFEX_STAND = {
       "text": "Feuerwehr, Polizei, Bagger",
       "bild": "img/app-512.png",
       "farbe": "#2a9fd8",
-      "status": "alpha",
+      "status": "preview",
       "ab": 3,
       "reihenfolge": 3,
       "version": "1.5.3"
@@ -40,7 +40,7 @@ window.KUKIFEX_STAND = {
       "text": "200 Kamera-Effekte",
       "bild": "img/app-512.png",
       "farbe": "#e8336f",
-      "status": "beta",
+      "status": "release",
       "ab": 4,
       "reihenfolge": 4,
       "version": "2.1.4"
