@@ -2,7 +2,7 @@
     { "repo": "WurmRITT", "titel": "WurmRITT", "text": "Auf dem Sandwurm durch die Wüste", "bild": "konzepte/wurmritt.webp", "farbe": "#b5552a", "status": "entwicklung", "ab": 6 },
     { "repo": "TraumKLEID", "titel": "TraumKLEID", "text": "Märchenhafte Kleider gestalten", "bild": "konzepte/traumkleid.webp", "farbe": "#a066c8", "status": "konzept", "ab": 18 },
     { "repo": "MatschLAB", "titel": "MatschLAB", "text": "Zu zweit Sand und Lava mischen", "bild": "konzepte/matschlab.webp", "farbe": "#2f2370", "status": "konzept", "ab": 4 },
-    { "repo": "NachtSCHICHT", "titel": "NachtSCHICHT", "text": "Heute Nacht geht einfach alles schief", "bild": "konzepte/nachtschicht.webp", "farbe": "#0f5560", "status": "konzept", "ab": 18 },
+    { "repo": "NachtSCHICHT", "titel": "NachtSCHICHT", "text": "Heute Nacht geht einfach alles schief", "bild": "konzepte/nachtschicht.webp", "farbe": "#0f5560", "status": "entwicklung", "ab": 18 },
     { "repo": "NinjaDOJO", "titel": "NinjaDOJO", "text": "Rechnen mit Ninja-Kraft, 1. Klasse", "bild": "konzepte/ninjadojo.webp", "farbe": "#d9261c", "status": "entwicklung", "ab": 6 },
     { "repo": "GeisterHAUS", "titel": "GeisterHAUS", "text": "Zu zweit lustige Geister fangen", "bild": "konzepte/geisterhaus.webp", "farbe": "#5a45b0", "status": "entwicklung", "ab": 4 },
     { "repo": "DinoFUND", "titel": "DinoFUND", "text": "Zu zweit Dinos ausgraben", "bild": "konzepte/dinofund.webp", "farbe": "#4c8f3c", "status": "konzept", "ab": 4 },

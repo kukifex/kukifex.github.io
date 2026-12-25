@@ -80,7 +80,7 @@ window.KUKIFEX_STAND = {
       "text": "Heute Nacht geht einfach alles schief",
       "bild": "konzepte/nachtschicht.webp",
       "farbe": "#0f5560",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 18
     },
     {
