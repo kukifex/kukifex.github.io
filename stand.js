@@ -54,7 +54,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 6,
       "reihenfolge": 5,
-      "version": "1.0.2"
+      "version": "1.2.0"
     },
     {
       "repo": "MatschLAB",
@@ -77,6 +77,72 @@ window.KUKIFEX_STAND = {
       "ab": 18,
       "reihenfolge": 13,
       "version": "1.0.2"
+    },
+    {
+      "repo": "NinjaDOJO",
+      "titel": "NinjaDOJO",
+      "text": "Rechnen mit Ninja-Kraft",
+      "bild": "img/app-512.png",
+      "farbe": "#d9261c",
+      "status": "preview",
+      "ab": 6,
+      "reihenfolge": 14,
+      "version": "1.0.1"
+    },
+    {
+      "repo": "Tuer3026",
+      "titel": "Tür 3026",
+      "text": "Türen für fremde Welten bauen",
+      "bild": "img/app-512.png",
+      "farbe": "#5b5cf0",
+      "status": "preview",
+      "ab": 7,
+      "reihenfolge": 14,
+      "version": "1.0.0"
+    },
+    {
+      "repo": "GeisterHAUS",
+      "titel": "GeisterHAUS",
+      "text": "Lustige Geister fangen",
+      "bild": "img/app-512.png",
+      "farbe": "#5a45b0",
+      "status": "preview",
+      "ab": 4,
+      "reihenfolge": 15,
+      "version": "1.0.1"
+    },
+    {
+      "repo": "DinoFUND",
+      "titel": "DinoFUND",
+      "text": "Dinos ausgraben und reiten",
+      "bild": "img/app-512.png",
+      "farbe": "#4c8f3c",
+      "status": "preview",
+      "ab": 4,
+      "reihenfolge": 16,
+      "version": "1.0.0"
+    },
+    {
+      "repo": "KaufLADEN",
+      "titel": "KaufLADEN",
+      "text": "Mit Euro bezahlen lernen",
+      "bild": "img/app-512.png",
+      "farbe": "#e0a02a",
+      "status": "preview",
+      "ab": 6,
+      "reihenfolge": 17,
+      "version": "1.0.1"
+    },
+    {
+      "repo": "WimmelWELT",
+      "titel": "WimmelWELT",
+      "text": "Suchen, staunen, Rätsel lösen",
+      "bild": "img/app-512.png",
+      "farbe": "#1f8a86",
+      "status": "preview",
+      "ab": 4,
+      "reihenfolge": 18,
+      "version": "1.0.0"
     }
   ],
   "konzepte": [
