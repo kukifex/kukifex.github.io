@@ -125,7 +125,7 @@ window.KUKIFEX_STAND = {
       "text": "Suchen, staunen, Rätsel lösen",
       "bild": "konzepte/wimmelwelt.webp",
       "farbe": "#1f8a86",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 4
     },
     {
