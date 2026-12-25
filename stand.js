@@ -98,7 +98,7 @@ window.KUKIFEX_STAND = {
       "text": "Zu zweit lustige Geister fangen",
       "bild": "konzepte/geisterhaus.webp",
       "farbe": "#5a45b0",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 4
     },
     {
