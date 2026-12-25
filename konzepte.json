@@ -8,6 +8,6 @@
     { "repo": "DinoFUND", "titel": "DinoFUND", "text": "Zu zweit Dinos ausgraben", "bild": "konzepte/dinofund.webp", "farbe": "#4c8f3c", "status": "entwicklung", "ab": 4 },
     { "repo": "KaufLADEN", "titel": "KaufLADEN", "text": "Mit Euro bezahlen lernen, 1. Klasse", "bild": "konzepte/kaufladen.webp", "farbe": "#e0a02a", "status": "entwicklung", "ab": 6 },
     { "repo": "WimmelWELT", "titel": "WimmelWELT", "text": "Suchen, staunen, Rätsel lösen", "bild": "konzepte/wimmelwelt.webp", "farbe": "#1f8a86", "status": "entwicklung", "ab": 4 },
-    { "repo": "MampfLOCH", "titel": "MampfLOCH", "text": "Futtern, bis alles verschluckt ist", "bild": "konzepte/mampfloch.webp", "farbe": "#6a3fd0", "status": "konzept", "ab": 4 },
+    { "repo": "MampfLOCH", "titel": "MampfLOCH", "text": "Futtern, bis alles verschluckt ist", "bild": "konzepte/mampfloch.webp", "farbe": "#6a3fd0", "status": "entwicklung", "ab": 4 },
     { "titel": "Werkzeug", "text": "Name folgt", "ab": 18 }
 ]

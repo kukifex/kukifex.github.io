@@ -57,6 +57,17 @@ window.KUKIFEX_STAND = {
       "version": "1.0.2"
     },
     {
+      "repo": "MatschLAB",
+      "titel": "MatschLAB",
+      "text": "Sand, Wasser, Lava mischen",
+      "bild": "img/app-512.png",
+      "farbe": "#2f2370",
+      "status": "preview",
+      "ab": 4,
+      "reihenfolge": 12,
+      "version": "1.0.1"
+    },
+    {
       "repo": "NachtSCHICHT",
       "titel": "NachtSCHICHT",
       "text": "Heute Nacht geht alles schief",
@@ -65,7 +76,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 18,
       "reihenfolge": 13,
-      "version": "1.0.0"
+      "version": "1.0.2"
     }
   ],
   "konzepte": [
@@ -156,7 +167,7 @@ window.KUKIFEX_STAND = {
       "text": "Futtern, bis alles verschluckt ist",
       "bild": "konzepte/mampfloch.webp",
       "farbe": "#6a3fd0",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 4
     },
     {
