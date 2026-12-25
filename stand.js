@@ -129,6 +129,15 @@ window.KUKIFEX_STAND = {
       "ab": 4
     },
     {
+      "repo": "MampfLOCH",
+      "titel": "MampfLOCH",
+      "text": "Futtern, bis alles verschluckt ist",
+      "bild": "konzepte/mampfloch.webp",
+      "farbe": "#6a3fd0",
+      "status": "konzept",
+      "ab": 4
+    },
+    {
       "titel": "Werkzeug",
       "text": "Name folgt",
       "ab": 18
