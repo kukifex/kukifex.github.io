@@ -5,14 +5,14 @@
         1. das Thema (Topic) "kukifex-app" traegt,
         2. GitHub Pages eingeschaltet hat und
         3. im Wurzelordner eine Datei kukifex.json hat:
-           titel, text, bild (Pfad im Repo), farbe (#rrggbb), status (idee | alpha | beta | fertig),
+           titel, text, bild (Pfad im Repo), farbe (#rrggbb), status (konzept | alpha | beta | release),
            ab (Alter), reihenfolge, version ("1.2.0" oder Pfad einer Skriptdatei, aus der VERSION gelesen wird).
     Thema entfernen = App verschwindet. Mehr ist nicht noetig, diese Seite muss dafuer nicht angefasst werden.
 
     Ablauf: sofort der mitgelieferte Stand (stand.js) oder der letzte Abruf dieses Browsers, dann live von GitHub.
     Die GitHub-Schnittstelle erlaubt ohne Anmeldung 60 Abfragen je Stunde und Anschluss; deshalb hoechstens eine
     Abfrage je zehn Minuten und Browser. Geht der Abruf schief, bleibt der letzte Stand stehen.
-    Geplante Apps stehen in konzepte.json (dieses Repository), freie Plaetze fuellen die letzte Reihe auf.
+    Geplante Apps stehen in konzepte.json (dieses Repository), sie erscheinen als Platzhalter mit der Stufe Konzept.
 */
 (function () {
     'use strict';
@@ -20,8 +20,7 @@
     var KONTO = 'kukifex', THEMA = 'kukifex-app', ZWEIG_ERSATZ = 'main';
     var LISTE = 'https://api.github.com/users/' + KONTO + '/repos?per_page=100&sort=pushed';
     var MERKER = 'kukifex-stand-1', FRISCH_MS = 10 * 60 * 1000;
-    var STUFEN = [['idee', 'Idee'], ['alpha', 'Alpha'], ['beta', 'Beta'], ['fertig', 'Fertig']];
-    var SPALTEN = 4;
+    var STUFEN = [['konzept', 'Konzept'], ['alpha', 'Alpha'], ['beta', 'Beta'], ['release', 'Release']];
     // Auf der eigenen Domain bleiben: GitHub Pages liefert die Apps unter jeder Domain der Startseite mit aus
     var BASIS = /(^|\.)kukifex\.(de|github\.io)$/.test(location.hostname) ? '/' : 'https://' + KONTO + '.github.io/';
 
@@ -41,6 +40,7 @@
         return /^[\w\-.\/]+(\?[\w=.\-]*)?$/.test(v) && v.indexOf('..') < 0 && v.charAt(0) !== '/' ? v : '';
     }
     function stufe(status) {
+        status = { idee: 'konzept', fertig: 'release' }[status] || status;      // alte Namen gelten weiter
         for (var i = 0; i < STUFEN.length; i++) { if (STUFEN[i][0] === status) { return i; } }
         return -1;
     }
@@ -52,7 +52,7 @@
             text: text(a.text, 90),
             bild: pfad(a.bild),
             farbe: /^#[0-9a-f]{6}$/i.test(a.farbe || '') ? a.farbe : '#56636f',
-            status: stufe(a.status) < 0 ? 'idee' : a.status,
+            status: stufe(a.status) < 0 ? 'konzept' : a.status,
             ab: Math.max(0, Math.min(99, Math.round(zahl(a.ab, 0)))),
             reihenfolge: zahl(a.reihenfolge, 1000),
             version: /^[\w.\-+]{1,20}$/.test(a.version || '') ? a.version : ''
@@ -121,15 +121,11 @@
             '<span class="stand"><b>' + STUFEN[stufe(a.status)][1] + '</b> ' + (a.version ? '<span>Version ' + esc(a.version) + '</span>' : '') + '</span></a></li>';
     }
     function kachelPlatz(p) {
-        var zeichen = p
-            ? '<path d="M38 70 66 42l8 8-28 28-10 2zM62 46l8 8" stroke-width="4" stroke-linejoin="round"/>'
-            : '<path d="M60 44v32M44 60h32" stroke-width="5" stroke-linecap="round"/>';
+        var zeichen = '<path d="M38 70 66 42l8 8-28 28-10 2zM62 46l8 8" stroke-width="4" stroke-linejoin="round"/>';
         return '<li class="app platz"><span class="kachel"><svg viewBox="0 0 120 120" fill="none" stroke="currentColor" aria-hidden="true">' +
             '<rect x="3" y="3" width="114" height="114" rx="33" stroke-width="3" stroke-dasharray="9 7"/>' + zeichen + '</svg></span>' +
-            (p
-                ? '<span class="titel"><b>' + esc(p.titel) + '</b> ' + alter(p.ab) + '</span>' +
-                  (p.text ? '<span class="text">' + esc(p.text) + '</span>' : '') + leiste('idee') + '<span class="stand"><b>Im Konzept</b></span>'
-                : '<span class="titel"><b>Freier Platz</b></span>') + '</li>';
+            '<span class="titel"><b>' + esc(p.titel) + '</b> ' + alter(p.ab) + '</span>' +
+            (p.text ? '<span class="text">' + esc(p.text) + '</span>' : '') + leiste('konzept') + '<span class="stand"><b>Konzept</b></span></li>';
     }
     function passt(ab, f) {
         if (f === 'alle') { return true; }
@@ -143,9 +139,6 @@
         var a = apps.filter(function (x) { return passt(x.ab, f); });
         var k = konzepte.filter(function (x) { return passt(x.ab, f); });
         var html = a.map(kachelApp).join('') + k.map(kachelPlatz).join('');
-        if (f === 'alle' && apps.length) {
-            for (var n = a.length + k.length; n % SPALTEN; n++) { html += kachelPlatz(null); }
-        }
         if (!html) { html = '<li class="leer">' + (apps.length ? 'Für dieses Alter gibt es noch keine App.' : 'Die Apps konnten nicht geladen werden. Bitte die Seite später neu laden.') + '</li>'; }
         if (html !== gezeigt) { ul.innerHTML = html; gezeigt = html; }
         if (ansagen) { ansage.textContent = a.length === 1 ? '1 App' : a.length + ' Apps'; }

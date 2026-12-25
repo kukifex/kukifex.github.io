@@ -49,11 +49,17 @@ window.KUKIFEX_STAND = {
   "konzepte": [
     {
       "titel": "Neue App",
-      "text": "Name folgt"
+      "text": "Name folgt",
+      "ab": 3
+    },
+    {
+      "titel": "Neue App",
+      "text": "Name folgt",
+      "ab": 6
     },
     {
       "titel": "Werkzeug",
-      "text": "Für Erwachsene, Name folgt",
+      "text": "Name folgt",
       "ab": 18
     }
   ]

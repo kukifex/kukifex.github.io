@@ -1,4 +1,5 @@
 [
-    { "titel": "Neue App", "text": "Name folgt" },
-    { "titel": "Werkzeug", "text": "Für Erwachsene, Name folgt", "ab": 18 }
+    { "titel": "Neue App", "text": "Name folgt", "ab": 3 },
+    { "titel": "Neue App", "text": "Name folgt", "ab": 6 },
+    { "titel": "Werkzeug", "text": "Name folgt", "ab": 18 }
 ]
