@@ -142,7 +142,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 4,
       "reihenfolge": 16,
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "repo": "KaufLADEN",
