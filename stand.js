@@ -66,10 +66,10 @@ window.KUKIFEX_STAND = {
       "ab": 18
     },
     {
-      "repo": "MatschLABOR",
-      "titel": "MatschLABOR",
+      "repo": "MatschLAB",
+      "titel": "MatschLAB",
       "text": "Zu zweit Sand und Lava mischen",
-      "bild": "konzepte/matschlabor.webp",
+      "bild": "konzepte/matschlab.webp",
       "farbe": "#2f2370",
       "status": "konzept",
       "ab": 4
