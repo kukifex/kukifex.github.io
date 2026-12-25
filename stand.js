@@ -68,6 +68,17 @@ window.KUKIFEX_STAND = {
       "version": "1.0.0"
     },
     {
+      "repo": "MandalaGLAS",
+      "titel": "MandalaGLAS",
+      "text": "Mandalas aus buntem Glas, die klingen",
+      "bild": "img/app-512.png",
+      "farbe": "#2a56c8",
+      "status": "preview",
+      "ab": 6,
+      "reihenfolge": 12,
+      "version": "1.0.1"
+    },
+    {
       "repo": "MatschLAB",
       "titel": "MatschLAB",
       "text": "Sand, Wasser, Lava mischen",
@@ -87,7 +98,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 18,
       "reihenfolge": 13,
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     {
       "repo": "ChaosIT",
@@ -98,7 +109,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 18,
       "reihenfolge": 14,
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "repo": "NinjaDOJO",
@@ -120,7 +131,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 7,
       "reihenfolge": 14,
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "repo": "GeisterHAUS",
@@ -175,7 +186,18 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 4,
       "reihenfolge": 19,
-      "version": "1.0.1"
+      "version": "1.1.0"
+    },
+    {
+      "repo": "TuerFABRIK",
+      "titel": "TürFABRIK",
+      "text": "Türen bauen und Welten entdecken",
+      "bild": "img/app-512.png",
+      "farbe": "#ff5f57",
+      "status": "preview",
+      "ab": 5,
+      "reihenfolge": 20,
+      "version": "1.1.0"
     }
   ],
   "konzepte": [
