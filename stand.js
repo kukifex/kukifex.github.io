@@ -89,7 +89,7 @@ window.KUKIFEX_STAND = {
       "text": "Rechnen mit Ninja-Kraft, 1. Klasse",
       "bild": "konzepte/ninjadojo.webp",
       "farbe": "#d9261c",
-      "status": "konzept",
+      "status": "entwicklung",
       "ab": 6
     },
     {
