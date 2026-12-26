@@ -65,7 +65,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 18,
       "reihenfolge": 11,
-      "version": "2.0.0"
+      "version": "2.0.1"
     },
     {
       "repo": "MandalaGLAS",
@@ -131,7 +131,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 7,
       "reihenfolge": 14,
-      "version": "1.1.0"
+      "version": "2.0.0"
     },
     {
       "repo": "GeisterHAUS",
@@ -197,7 +197,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 5,
       "reihenfolge": 20,
-      "version": "1.1.0"
+      "version": "2.0.0"
     }
   ],
   "konzepte": [
