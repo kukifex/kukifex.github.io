@@ -65,7 +65,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 18,
       "reihenfolge": 11,
-      "version": "4.0.0"
+      "version": "4.0.1"
     },
     {
       "repo": "MandalaGLAS",
