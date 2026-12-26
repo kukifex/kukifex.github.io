@@ -59,13 +59,13 @@ window.KUKIFEX_STAND = {
     {
       "repo": "TraumKLEID",
       "titel": "TraumKLEID",
-      "text": "Kleider entwerfen wie im Märchen",
+      "text": "Kleider entwerfen, stylen und auf dem Laufsteg gewinnen",
       "bild": "img/app-512.png",
       "farbe": "#a066c8",
       "status": "preview",
       "ab": 18,
       "reihenfolge": 11,
-      "version": "2.0.1"
+      "version": "3.0.0"
     },
     {
       "repo": "MandalaGLAS",
