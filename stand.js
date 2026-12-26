@@ -59,13 +59,13 @@ window.KUKIFEX_STAND = {
     {
       "repo": "TraumKLEID",
       "titel": "TraumKLEID",
-      "text": "Kleider wie aus dem Märchen",
+      "text": "Kleider entwerfen wie im Märchen",
       "bild": "img/app-512.png",
       "farbe": "#a066c8",
       "status": "preview",
       "ab": 18,
       "reihenfolge": 11,
-      "version": "1.0.0"
+      "version": "2.0.0"
     },
     {
       "repo": "MandalaGLAS",
@@ -76,7 +76,7 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 6,
       "reihenfolge": 12,
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "repo": "MatschLAB",
