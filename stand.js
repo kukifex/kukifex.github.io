@@ -65,18 +65,18 @@ window.KUKIFEX_STAND = {
       "status": "preview",
       "ab": 18,
       "reihenfolge": 11,
-      "version": "3.1.0"
+      "version": "4.0.0"
     },
     {
       "repo": "MandalaGLAS",
       "titel": "MandalaGLAS",
-      "text": "Mandalas aus buntem Glas, die klingen",
+      "text": "Bilder und Mandalas aus buntem Glas, die klingen",
       "bild": "img/app-512.png",
       "farbe": "#2a56c8",
       "status": "preview",
       "ab": 6,
       "reihenfolge": 12,
-      "version": "1.0.2"
+      "version": "1.1.0"
     },
     {
       "repo": "MatschLAB",
